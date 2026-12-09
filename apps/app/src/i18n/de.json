@@ -3,14 +3,14 @@
     "difficulty": {
       "custom": "Benutzerdefiniert",
       "iterations": "Iterationen",
-      "memory_size": "Speichergröße (kb)",
+      "memory_size": "Speichergröße (kB)",
       "parallelism": "Parallelität",
       "recommended": "Empfohlen"
     },
     "difficulty_label": "Schwierigkeit",
     "display_name": "Anzeigename",
     "generation": "Generation",
-    "generator_settings": "Generator Einstellungen",
+    "generator_settings": "Generatoreinstellungen",
     "length": "Länge",
     "notes": "Notizen",
     "url": "URL",
@@ -53,7 +53,7 @@
     "language": {
       "language": "Sprache",
       "set_your_preferred_language": "Wähle deine bevorzugte Sprache",
-      "set_your_preferred_language_text": "Wir haben versucht, deine bevorzugte Sprache automatisch zu erkennen. Falls das nicht richtig war kannst du sie hier ändern."
+      "set_your_preferred_language_text": "Wir haben versucht, deine Sprache automatisch zu erkennen. Falls das nicht richtig war kannst du sie hier ändern."
     },
     "vault_settings": {
       "configure_your_vault_text": "Die Generierungsschwierigkeit bestimmt wie lange es dauert ein Passwort zu generieren. Wir geben dir hierfür eine empfohlene Einstellung mit einem guten Kompromiss zwischen Sicherheit und Erstellungszeit. Du kannst die Erstellungszeit mit dem \"Schwierigkeit messen\" Button messen.",
@@ -97,7 +97,7 @@
     },
     "heading": "Einstellungen",
     "vault": {
-      "default_generator_difficulty": "Standard Generierungsschwierigkeit",
+      "default_generator_difficulty": "Standardgenerierungsschwierigkeit",
       "delete": "Tresor Löschen",
       "encrypt": "Tresor verschlüsseln",
       "export": "Tresor Exportieren",

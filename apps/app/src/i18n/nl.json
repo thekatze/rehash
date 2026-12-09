@@ -3,7 +3,7 @@
     "difficulty": {
       "custom": "Aangepast",
       "iterations": "Iteraties",
-      "memory_size": "Opslaggrootte (kb)",
+      "memory_size": "Opslaggrootte (kB)",
       "parallelism": "Parallelisme",
       "recommended": "Aanbevolen"
     },

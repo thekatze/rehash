@@ -3,7 +3,7 @@
     "difficulty": {
       "custom": "Custom",
       "iterations": "Iterations",
-      "memory_size": "Memory Size (kb)",
+      "memory_size": "Memory Size (kB)",
       "parallelism": "Parallelism",
       "recommended": "Recommended"
     },
